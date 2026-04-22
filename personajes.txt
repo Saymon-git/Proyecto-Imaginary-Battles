@@ -1,0 +1,16 @@
+nombre,pelicula,rol,vida,ataque,defensa
+Hercules,Hercules,Ataque,100,25,10
+Sulley,Monsters Inc,Defensa,140,12,20
+Mulan,Mulan,Balanceado,110,18,15
+Buzz Lightyear,Toy Story,Ataque,95,22,12
+Baymax,Big Hero 6,Defensa,160,8,25
+Simba,El Rey Leon,Balanceado,115,20,14
+Aladdin,Aladdin,Ataque,90,24,8
+Maui,Moana,Defensa,145,10,22
+Elastigirl,Los Increibles,Balanceado,105,17,16
+Woody,Toy Story,Balanceado,100,16,14
+Merida,Brave,Ataque,92,23,9
+Genie,Aladdin,Ataque,85,28,6
+Moana,Moana,Balanceado,108,19,13
+Stitch,Lilo y Stitch,Ataque,88,26,7
+Mushu,Mulan,Ataque,80,27,5

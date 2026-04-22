@@ -1,0 +1,30 @@
+{
+    "jugadores": [
+        {
+            "nombre": "Saymon",
+            "avatar": "✨ Mago",
+            "puntaje": 5,
+            "huecos_derrotados": 2,
+            "personajes": [
+                "Hercules",
+                "Sulley",
+                "Mulan",
+                "Moana",
+                "Merida",
+                "Aladdin",
+                "Genie"
+            ]
+        },
+        {
+            "nombre": "Juancito",
+            "avatar": "🛡️ Protector",
+            "puntaje": 0,
+            "huecos_derrotados": 0,
+            "personajes": [
+                "Hercules",
+                "Maui",
+                "Genie"
+            ]
+        }
+    ]
+}
